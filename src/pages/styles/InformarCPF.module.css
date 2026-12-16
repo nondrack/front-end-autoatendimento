@@ -1,0 +1,74 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  border-radius: 12px;
+  background-color: #f5f5f5;
+  width: 320px;
+}
+
+.inputCpf {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.4rem;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  letter-spacing: 2px;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: 100%;
+}
+
+.tecla,
+.teclaAcao {
+  padding: 16px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tecla:active,
+.teclaAcao:active {
+  transform: scale(0.97);
+}
+
+.teclaAcao {
+  font-size: 0.95rem;
+  background-color: #e0e0e0;
+}
+
+.link {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  text-align: center;
+  text-decoration: none; /* Tira o sublinhado */
+  color: #ffffff;
+  background-color: #28a745;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 8px;
+}
+
+.link:hover {
+  background-color: #218838;
+}

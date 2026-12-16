@@ -1,0 +1,452 @@
+.page {
+  min-height: 100vh;
+  padding: 28px clamp(24px, 7vw, 104px) 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #173c2c;
+  background:
+    radial-gradient(ellipse at 82% 45%, rgba(218, 239, 211, 0.72), transparent 36%),
+    #f7faf4;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.header,
+.brand,
+.kioskStatus,
+.footer {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  justify-content: space-between;
+}
+
+.brand {
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brandIcon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 13px;
+  color: #fff;
+  background: #24804f;
+}
+
+.brandIcon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.brandName {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.07em;
+}
+
+.brandName span {
+  color: #73ad47;
+}
+
+.kioskStatus {
+  gap: 9px;
+  padding: 10px 15px;
+  border: 1px solid #dfe9db;
+  border-radius: 999px;
+  color: #456b55;
+  background: rgba(255, 255, 255, 0.78);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #51a969;
+  box-shadow: 0 0 0 4px #e6f3e7;
+}
+
+.hero {
+  width: min(1120px, 100%);
+  flex: 1;
+  align-self: center;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: clamp(36px, 8vw, 110px);
+  padding: 58px 0;
+}
+
+.content {
+  max-width: 530px;
+}
+
+.eyebrow {
+  margin-bottom: 20px;
+  color: #5a9564;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.content h1 {
+  margin: 0;
+  color: #173c2c;
+  font-size: clamp(3rem, 6vw, 5.25rem);
+  font-weight: 800;
+  letter-spacing: -0.075em;
+  line-height: 1.03;
+}
+
+.content h1 span {
+  color: #5d9b5b;
+}
+
+.description {
+  max-width: 440px;
+  margin: 24px 0 30px;
+  color: #63766a;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.startButton {
+  min-height: 62px;
+  padding: 0 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  border-radius: 16px;
+  color: #fff;
+  background: #24804f;
+  box-shadow: 0 12px 25px rgba(36, 128, 79, 0.2);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.startButton:hover {
+  transform: translateY(-2px);
+  background: #1d6c42;
+  box-shadow: 0 15px 28px rgba(36, 128, 79, 0.25);
+}
+
+.startButton:focus-visible {
+  outline: 3px solid #8ccf79;
+  outline-offset: 4px;
+}
+
+.startButton svg {
+  width: 22px;
+  height: 22px;
+}
+
+.buttonHint {
+  margin-top: 13px;
+  color: #87958a;
+  font-size: 0.8125rem;
+}
+
+.illustration {
+  position: relative;
+  min-height: 390px;
+  display: grid;
+  place-items: center;
+}
+
+.orbit {
+  position: absolute;
+  width: min(34vw, 380px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(97, 155, 91, 0.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(97, 155, 91, 0.035), 0 0 0 70px rgba(97, 155, 91, 0.025);
+}
+
+.basket {
+  position: relative;
+  width: min(100%, 370px);
+  color: #24804f;
+  transform: translateY(28px);
+}
+
+.basket > svg {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 18px 16px rgba(39, 93, 52, 0.1));
+}
+
+.basketItems {
+  position: absolute;
+  z-index: 2;
+  inset: -5px 14% auto;
+  height: 130px;
+}
+
+.basketItems span {
+  position: absolute;
+  display: block;
+}
+
+.leaf {
+  left: 17%;
+  top: 26px;
+  width: 65px;
+  height: 100px;
+  border: 7px solid #4f9b61;
+  border-radius: 100% 0 100% 0;
+  background: #8dbb66;
+  transform: rotate(-37deg);
+}
+
+.carrot {
+  left: 42%;
+  top: 18px;
+  width: 42px;
+  height: 115px;
+  border-radius: 70% 70% 45% 45%;
+  background: linear-gradient(90deg, #ed9145, #ffb75d);
+  transform: rotate(12deg);
+}
+
+.carrot::before,
+.carrot::after {
+  position: absolute;
+  top: -19px;
+  width: 9px;
+  height: 30px;
+  border-radius: 100%;
+  background: #5b9b5c;
+  content: "";
+}
+
+.carrot::before {
+  left: 8px;
+  transform: rotate(-24deg);
+}
+
+.carrot::after {
+  right: 7px;
+  transform: rotate(25deg);
+}
+
+.apple {
+  right: 8%;
+  top: 35px;
+  width: 82px;
+  height: 83px;
+  border-radius: 47% 47% 50% 50%;
+  background: #e8785b;
+  box-shadow: inset 9px 5px 0 rgba(255, 255, 255, 0.16);
+}
+
+.apple::before {
+  position: absolute;
+  left: 38px;
+  top: -15px;
+  width: 8px;
+  height: 21px;
+  border-radius: 8px;
+  background: #795b3b;
+  content: "";
+  transform: rotate(12deg);
+}
+
+.lemon {
+  left: 31%;
+  top: 57px;
+  width: 62px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f0c84b;
+  transform: rotate(-18deg);
+}
+
+.sparkle {
+  position: absolute;
+  top: 17%;
+  right: 15%;
+  color: #e5b94e;
+  font-size: 2rem;
+}
+
+.fruit {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+.fruitOne {
+  top: 20%;
+  left: 12%;
+  width: 12px;
+  height: 12px;
+  background: #e6b849;
+}
+
+.fruitTwo {
+  right: 9%;
+  bottom: 24%;
+  width: 9px;
+  height: 9px;
+  background: #71a966;
+}
+
+.fruitThree {
+  bottom: 19%;
+  left: 20%;
+  width: 7px;
+  height: 7px;
+  background: #e8785b;
+}
+
+.freshBadge {
+  position: absolute;
+  right: 2%;
+  bottom: 8%;
+  z-index: 3;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(225, 235, 220, 0.8);
+  border-radius: 13px;
+  color: #456b55;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(40, 76, 48, 0.1);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.freshBadge span {
+  width: 21px;
+  height: 21px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #65a665;
+  font-size: 0.75rem;
+}
+
+.footer {
+  justify-content: center;
+  gap: 13px;
+  padding-top: 15px;
+  color: #8a978c;
+  font-size: 0.8125rem;
+}
+
+.footerDivider {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #a4b1a4;
+}
+
+@media (max-width: 760px) {
+  .page {
+    min-height: 100vh;
+    padding: 20px 24px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 45px 0 24px;
+  }
+
+  .content {
+    max-width: 560px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .content h1 {
+    font-size: clamp(2.8rem, 11vw, 4.5rem);
+  }
+
+  .description {
+    margin: 20px auto 25px;
+  }
+
+  .illustration {
+    min-height: 260px;
+  }
+
+  .orbit {
+    width: min(70vw, 290px);
+  }
+
+  .basket {
+    width: min(80%, 300px);
+    transform: translateY(18px);
+  }
+
+  .basketItems {
+    height: 100px;
+  }
+
+  .leaf {
+    width: 50px;
+    height: 75px;
+  }
+
+  .carrot {
+    height: 86px;
+    width: 34px;
+  }
+
+  .apple {
+    width: 65px;
+    height: 66px;
+  }
+
+  .lemon {
+    width: 49px;
+    height: 38px;
+  }
+
+  .freshBadge {
+    right: 4%;
+    bottom: 1%;
+  }
+}
+
+@media (max-width: 420px) {
+  .kioskStatus {
+    padding: 8px 11px;
+    font-size: 0.75rem;
+  }
+
+  .brandIcon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brandName {
+    font-size: 1.3rem;
+  }
+
+  .footer {
+    font-size: 0.72rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .startButton {
+    transition: none;
+  }
+}

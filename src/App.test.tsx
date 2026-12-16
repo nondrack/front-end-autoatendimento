@@ -1,9 +1,15 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react';
-import App from './App';
+import { Home } from './pages/Home';
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+jest.mock('react-router-dom', () => ({
+  Link: ({ to, children }: { to: string; children: React.ReactNode }) => (
+    <a href={to}>{children}</a>
+  ),
+}));
+
+test('renders the self-checkout welcome screen', () => {
+  render(<Home />);
+  expect(screen.getByRole('heading', { name: /suas compras, no seu ritmo/i })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /começar compra/i })).toHaveAttribute('href', '/InformarCPF');
 });

@@ -1,0 +1,29 @@
+.navbar {
+  background-color: #1e293b;
+  padding: 16px 32px;
+}
+
+.lista {
+  display: flex;
+  gap: 100px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+
+.item {
+  font-size: 2rem;
+}
+
+.link {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: #38bdf8;
+  
+}
