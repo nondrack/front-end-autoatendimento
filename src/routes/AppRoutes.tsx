@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { Home } from '../pages/Home';
 import { InformarCPF } from '../pages/InformarCPF';
-import { EfetuarCompra } from '../pages/EfetuarCompra'
+import { Perfil } from '../pages/EfetuarCompra'
 import { FormaDePagamento } from '../pages/FormaDePagamento'
 import { Navbar } from '../components/Navbar'
 import { Pagamento } from '../pages/Pagamento';
@@ -17,7 +17,7 @@ function RouteContent() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/InformarCPF"  element={<InformarCPF />} />
-        <Route path="/EfetuarCompra" element={<EfetuarCompra />} />
+        <Route path="/EfetuarCompra" element={<Perfil />} />
         <Route path="/FormaDePagamento" element={<FormaDePagamento />} />
         <Route path="/Pagamento" element={<Pagamento />} />
         <Route path="/Finalizar" element={<Finalizar />} />
